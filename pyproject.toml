@@ -19,6 +19,12 @@ dependencies = [
   "pillow>=10.0.1",
   # Security fix for CVE-2023-4863: https://pillow.readthedocs.io/en/stable/releasenotes/10.0.1.html
   "python-dotenv",
+  "datasets>=4.8.4",
+  "openai>=2.29.0",
+  "langchain>=1.2.13",
+  "langchain-community>=0.4.1",
+  "rank-bm25>=0.2.2",
+  "pypdf>=6.9.2",
 ]
 
 [project.optional-dependencies]
